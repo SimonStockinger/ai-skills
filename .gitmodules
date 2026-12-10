@@ -4,3 +4,6 @@
 [submodule "ai-skills-swe"]
 	path = ai-skills-swe
 	url = git@github.com:SimonStockinger/ai-skills-security.git
+[submodule "ai-skills-finance"]
+	path = ai-skills-finance
+	url = git@github.com:SimonStockinger/ai-skills-finance.git
