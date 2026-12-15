@@ -7,3 +7,6 @@
 [submodule "ai-skills-finance"]
 	path = ai-skills-finance
 	url = git@github.com:SimonStockinger/ai-skills-finance.git
+[submodule "ai-skills-tutoring"]
+	path = ai-skills-tutoring
+	url = git@github.com:SimonStockinger/ai-skills-tutoring.git
